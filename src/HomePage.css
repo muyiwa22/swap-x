@@ -1,0 +1,1529 @@
+.smart-section {
+    overflow: hidden !important;
+    /* border: 2px solid blue; */
+}
+.trade-header {
+    font-family: Nunito;
+    font-weight: 900;
+    font-style: Black;
+    font-size: 62px;
+    letter-spacing: -2%;
+}
+
+.trade-header-img {
+    width: 380.0308015209132px;
+    height: 41.34865231971638px;
+    z-index: -1;
+    top: 170.25px;
+    left: 3.41px;
+    rotate: 0.16deg;
+}
+
+.trade-p {
+    width: 391px;
+    height: 44px;
+    font-family: Nunito;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 16px;
+    line-height: 22px;
+    color: #7B7B7B;
+    opacity: 1;
+}
+
+.trade-button {
+    width: 261px;
+    height: 60px;
+    opacity: 1;
+    background-color: #62049C;
+}
+
+a {
+    text-decoration: none;
+}
+
+.trade-button a {
+    font-family: Nunito;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 21.82px;
+}
+
+.main-swap-container {
+    height: 128.83938598632812px;
+}
+
+.swap-x-card {
+    height: 128.83938598632812px
+}
+
+.swap-x-text {
+    width: 65%;
+}
+
+.background-ring {
+    overflow: hidden;
+    width: 390px;
+    z-index: 1;
+    top: 690px;
+    right: 0;
+}
+
+.content-header {
+    font-family: Inter;
+    font-weight: 500;
+    font-size: 14.14px;
+    color: var(--text);
+}
+
+.content-p {
+    font-family: Inter;
+    font-weight: 400;
+    font-size: 11.78px;
+    color: var(--paragraph);
+    margin-top: -3px !important;
+}
+
+/* .content {
+    width: 940px;
+    margin-top: 37px;
+    height: 50.28px;
+} */
+
+.swap {
+    width: 178.84px;
+    height: 50.28px;
+    opacity: 1;
+}
+
+.swap-content {
+    margin: 0 !important;
+}
+
+.swap-text {
+    width: 116px;
+    height: 49px;
+}
+
+.swap-content {
+    width: 116px;
+    height: 46.7px;
+    opacity: 1;
+    gap: 4.71px;
+}
+
+.connect {
+    width: 258.8484802246094px;
+    height: 50.27878952026367px;
+    opacity: 1;
+}
+
+/* .mobile-container {
+    border: 2px solid red;
+} */
+
+.group-swap{
+    width: 257px;
+    height: 88px;
+    font-family: Nunito;
+    font-weight: 900;
+    font-style: Black;
+    font-size: 36px;
+    opacity: 1;
+}
+
+.group-swap > span {
+    color: #62049C;
+    padding-Left: 15px;
+}
+
+    .xl-screen {
+    width: 95%;
+}
+
+.card-group {
+    width: 1236px;
+    height: 258px;
+    border-radius: 19.18px;
+}
+
+.card-png {
+    width: 291px;
+    height: 258px;
+    background: linear-gradient(#D9D9D9, #D9D9D9) padding-box,
+    linear-gradient(135deg, #62049C, #4F9CF9) border-box;
+    border: 2px solid transparent;
+    border-radius: 20px;
+}
+
+.card-title {
+    font-family: Inter;
+    font-weight: 800;
+    font-style: Extra Bold;
+    font-size: 21.48px;
+    line-height: 130%;
+    letter-spacing: 0px;
+    color: var(--nab-button-bg);
+}
+
+.card-text {
+    font-family: Nunito;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 12.27px;
+    line-height: 150%;
+    letter-spacing: 0%;
+}
+
+.card-two {
+    width: 47%; 
+    height: 224px;
+    opacity: 1;
+    border-width: 2px;
+    background: linear-gradient(#F3EEF6, #F3EEF6) padding-box,
+    linear-gradient(135deg, #62049C, #4F9CF9) border-box;
+    border: 2px solid transparent;
+    border-radius: 20px;
+}
+
+.phone-index {
+    margin-left: 500px;
+}
+
+.card-two:nth-child(3) {
+    margin-left: 690px;
+}
+
+.phone-handshake {
+    top: -10px;
+    right: 0;
+    z-index: -1;
+}
+
+.how-it-works-container {
+    width: 90%;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.how-it-works {
+    width: 23%; 
+    height: 88px;
+    font-family: Nunito;
+    font-weight: 900;
+    font-style: Black;
+    font-size: 36px;
+    line-height: 88px;
+}
+
+.card-body-two {
+    width: 60%;
+}
+
+.card-title-two {
+    font-family: Nunito;
+    font-weight: 800;
+    font-style: ExtraBold;
+    font-size: 18px;
+    color: #62049C;
+}
+
+.card-title-three {
+    font-family: Nunito;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 16px;
+    text-align: justify;
+}
+
+.card-text-p {
+    font-family: Nunito;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 16px;
+     width: 90%;
+    line-height: 160%;
+    text-align: justify;
+}
+
+.pro-tips {
+    width: 40%;
+    height: 175px;
+}
+
+.to-be-honest {
+    height: 110px;
+}
+
+.pro-tips h3 {
+    font-family: Nunito;
+    height: 45px;
+    font-weight: 800;
+    font-style: ExtraBold;
+    color: #62049C;
+    font-size: 18px;
+}
+
+.pro-tips  h4 {
+    font-family: Nunito;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 16px;
+    color: #7B7B7B;
+}
+
+.how-phone-bg {
+    top: -50px;
+    right: -50px;
+}
+
+.upload {
+    width: 187px;
+    height: 122px;
+}
+
+.special {
+    width: 128px; 
+    height: 167px
+}
+
+.swap-smile {
+    width: 184px;
+    height: 148px;
+}
+
+.barter-bg {
+        height: 369px;;
+}
+
+.barter-text-header {
+    font-family: Nunito;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 24px;
+    letter-spacing: 0%;
+}
+
+.barter-text-p {
+    font-family: Nunito;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 18px;
+    margin-top: -10px;
+}
+
+.image-stars {
+    width: 300px;
+    height: 369px;
+   /* margin-left: -123px; */
+   object-fit: cover;
+   background-position: center;
+}
+
+.image616-box {
+    width: 25%;
+    height: 263px;
+    margin-left: 40px;
+    margin-top: 19px;
+}
+
+.image617-box {
+    height: 263px;
+    margin-left: -5px;
+    margin-top: 19px;
+}
+
+.image618-box {
+   height: 263px;
+   margin-top: 19px;
+   margin-left: 140px;
+}
+
+.image618 {
+    margin-top: 27px;
+    width: 291px;
+    height: 234px;
+}
+
+.image617 {
+    width: 330px;
+}
+
+.image616 {
+    width: 237px;
+    height: 263px;
+    opacity: 1;
+}
+
+.image616-text, .image617-text, .image618-text {
+    font-family: Nunito;
+    font-weight: 800;
+    font-style: ExtraBold;
+    font-size: 36px;
+    background: linear-gradient(90deg, #FBBC05, #D9D9D9);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.trade-by-barter {
+    background-image: url('./asset/trade-by-barter.png');
+    background-repeat: repeat-y;
+}
+
+.image616-text {
+    padding-top: 145px;
+    margin-left: -30px;
+}
+
+.image617-text {
+    padding-top: 80px;
+    margin-left: 0px;
+}
+
+.image618-text {
+    width: 207px;
+    top: 110px;
+    right: 50px;
+}
+
+.benefit-text-header {
+    font-family: Nunito;   
+    font-weight: 900;
+    font-style: Black;
+    font-size: 36px;
+    line-height: 88px;
+    letter-spacing: -2%;
+}
+
+.benefit-list {
+    font-family: Nunito;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 32px;
+    line-height: 88px;
+    letter-spacing: -2%;
+
+}
+
+.benefit-image {
+    width: 295px;
+    height: 319px;
+    opacity: 1;
+    top: 2758px;
+    left: 1070px;
+}
+
+.benefit-container {
+    width: 93%;
+}
+
+.user-container {
+    border-radius: 16px;
+    height: 241px;
+    border-width: 2px;
+    background: linear-gradient( white, #FFFFFF) padding-box,
+    linear-gradient(135deg, #4F9CF9, #62049C) border-box;
+    border: 2.8px solid transparent;
+    border-radius: 20px
+}
+
+.user-card-body {
+    width: 70%;
+}
+
+.user-says-bg {
+    top: 350px;
+    left: 0;
+ }
+
+
+ .other-user {
+    width: 95%;
+ }
+
+ .other-users-text {
+    width: 35%;
+    font-family: Nunito;
+    font-weight: 800;
+    font-style: ExtraBold;
+    font-size: 32px;
+    line-height: 88px;
+    letter-spacing: -2%;
+    color: #424242;
+}
+ 
+ .user-card-title {
+    font-family: Nunito;
+    font-weight: 800;
+    font-style: ExtraBold;
+    font-size: 32px;
+    line-height: 50px;
+    letter-spacing: -2%;
+}
+
+.user-card-text {
+    font-family: Nunito;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 20px;;
+    line-height: 32px;
+    letter-spacing: -2%;
+}
+
+
+.card-img-top {
+    width: 131px;
+    height: 131px;
+}
+
+.new-update {
+    width: 78%;
+}
+
+.new-update-header-text {
+    font-family: Nunito;
+    font-weight: 800;
+    font-style: ExtraBold;
+    font-size: 48px;
+    text-align: center;
+    color: #26043C;
+}
+
+.new-update-p {
+    font-family: Nunito;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 18px;
+    line-height: 30px;
+    letter-spacing: 0%;
+    text-align: center;
+    color: #6F6C90;
+}
+
+.new-update-pp {
+    font-family: Nunito;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 16px;
+    line-height: 18px;
+    letter-spacing: 0px;
+    text-align: center;
+    color: #6F6C90;
+}
+
+.check-mark {
+    width: 22px;
+    height: 22px;
+}
+
+.input-info {
+    width: 100%;
+    height: 60px;
+    padding-left: 40px;
+}
+
+input:focus {
+    outline: none;
+}
+
+.input-info-button {
+    width: 25%;
+    height: 48px;
+    top: 7px;
+    left: 73.5%;
+    padding-top: 5px;
+    padding-right: 32px;
+    padding-left: 32px;
+    color: #FFFFFF;
+    background-color: #62049C;
+}
+
+.new-update-img-container {
+    margin-top: 110px;
+    background-color: #62049C;
+    height: 465.1621398925781px;
+}
+
+.card-update-cont {
+    width: 400px;
+    margin-top: 70px;
+    margin-left: 25%;
+}
+
+.card-body-update {
+    width: 80%;
+}
+
+.card-update-title{
+    width: 30%;
+    font-family: Nunito;
+    font-weight: 800;
+    font-style: ExtraBold;
+    font-size: 51px;
+    line-height: 46px;
+    letter-spacing: 0px;
+    color: #FFFFFF;
+}
+
+.element-update {
+    width: 256px;
+    height: 36px;
+    margin-top: 65px;
+    margin-left: 75px;
+    z-index: -1;
+}
+
+.update-text-p {
+    width: 85%;
+    font-family: Nunito;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 18px;
+    line-height: 20px;
+    letter-spacing: 8%;
+    color: #D9D9D9;
+    margin-top: 10px;
+}
+
+.iphone {
+    margin-top: 30px;
+    margin-left: 228px;
+}
+
+.exchange {
+    right: 580px;
+    z-index: 1;
+}
+
+.big-phone {
+    width: 203px;
+    height: 381px;
+    top: 15px;
+    right: 450px;
+    opacity: 1;
+}
+
+.handsome-smile {
+    width: 347px;
+    height: 548px;
+    top: -83px;
+    right: 25px;
+    opacity: 1;
+}
+
+.update-button {
+    font-family: DM Sans;
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 20px;
+    letter-spacing: 0%;
+    text-align: center;
+    color: #62049C;
+    cursor: pointer;
+}
+
+ul li {
+    list-style: none;
+}
+
+@media (max-width: 1366px) {
+    /* .mobile-container {
+    } */
+
+    .xl-screen {
+        width: 100%;
+    }
+
+    .iphone {
+        margin-top: 30px;
+        margin-left: 202px;
+    }
+
+    .newsletter-cont {
+        margin-top: 20px;
+    }
+
+    .footer-bottom {
+        margin-top: 130px;
+    }
+}
+
+@media (max-width: 1350px) {
+      .new-update-p {
+        width: 100%;
+      }
+
+     .iphone {
+        margin-top: 30px;
+        margin-left: 190px;
+    }
+}
+
+@media (max-width: 1200px) {
+    .smart-section {
+        /* border: 4px solid green; */
+        height: auto;      
+    }
+
+    .navbar {
+       display: block !important;
+    }
+    
+    .navbar-containers {
+        display: none !important;
+    }
+
+    .smarter-container {
+        display: inline;
+        width: 100%;
+    } 
+
+    .trade-header {
+        font-family: Nunito;
+        font-weight: 900;
+        font-style: Black;
+        font-size: 48px;
+        letter-spacing: -2%;
+    }
+
+    .trade-p {
+        width: 80%;
+        font-size: 16px;
+    }
+
+    .trade-button {
+        background-color:#62049C;
+    }
+
+   .trade-button a {
+       font-size: 16.82px;
+   }
+   
+    .swap-md-image {
+        width: 100% !important;
+        background-position: center;
+        height: 300px;
+        object-fit: cover;
+    }
+
+   .card-group {
+        max-width: 1236px;
+        height: 258px;
+        border-radius: 19.18px;
+        border-width: 2px;
+}   
+    .main-swap-container {
+        height: auto;
+    }
+   
+    .trade-header-img {
+      top: 130px;
+      left: 0;
+      /* width: 60%; */
+    }
+
+    .card {
+        max-width: 291px;
+        height: 258px;
+        /* border: 2px solid blue; */
+        background-color: var(--card-bg);
+
+    }
+
+    .card-png {
+        margin-top: 20px;
+        margin-bottom: 20px;
+    }
+
+    .card-title {
+        font-family: Inter;
+        font-weight: 800;
+        font-style: Extra Bold;
+        font-size: 21.48px;
+        line-height: 130%;
+        letter-spacing: 0px;
+        color: var(--nab-button-bg);
+
+    }
+    .mobile-card-container {
+        width: 100% !important;
+    }
+
+    .pro-tips {
+        width: 50%;
+        height: 175px;
+        margin-left: 140px;
+    }
+
+    .barter-bg {
+        display: none;
+}
+
+    .card-text {
+        font-family: Nunito;
+        font-weight: 400;
+        font-style: Regular;
+        font-size: 12.27px;
+        line-height: 150%;
+        letter-spacing: 0%;
+
+    }
+
+    .how-it-works-container {
+        display: inline-block;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+        width: 100%;
+    }
+
+    .how-it-works {
+        font-size: 36px;
+        margin-left: auto;
+        margin-right: auto;
+        width: fit-content !important; 
+        height: fit-content !important;
+    }
+
+    .phone-handshake {
+        display: none;
+    }
+
+    .how-phone-bg {
+        /* z-index: -10 !important; */
+        top: 230px; 
+        right: 0px;
+    }
+
+    .card-two {
+        width: 70%; 
+        margin: 23px auto 23px auto;
+    }
+
+    .card-two:nth-child(3) {
+        margin-left: auto !important;
+    }
+
+    .trade-by-barter {
+         background-image: url('./assets/trade-by-barter.png');
+         background-repeat: repeat-y;
+         height: 1000px;
+    }
+
+    .image616-box {
+        width: 60%;
+        height: 263px;
+        margin-left: 20%;
+        margin-top: 30px;
+    }
+
+    .image617-box {
+        width: 60%;
+        margin-left: 20%;
+        margin-top: 30px;
+    }
+
+    .image618-box {
+        width: 60%;
+        margin-top: 30px;
+        margin-left: 20%;
+    }
+
+    .image618 {
+        width: 291px;
+        height: 234;
+    }
+
+    .image616-text {
+        padding-top: 105px;
+        margin-left: 10px;
+        width: 190px !important;
+    }
+
+    .image617-text {
+        width: 250px;
+    }  
+        
+    .image618-text {
+        width: 307px;
+        top: auto;
+        right: 320px;
+        bottom: 0px;
+}
+
+    .benefit-container {
+        width: 95%;
+        margin-left: auto;
+        margin-right: auto;
+} 
+
+    .benefit-text-header {
+        text-align: start;
+}
+
+    .user-says-bg {
+        top: 150px;
+    }   
+
+    /* .other-user {
+        margin-top: 25px;
+    } */
+
+    .other-users-text {
+        width: 52%;
+        font-size: 35px;
+}
+
+    .user-container {
+        justify-content: space-evenly;
+        /* margin-top: 10px; */
+}
+    .user-card-body {
+        width: 60% !important;
+    }
+
+    .card-img-top {
+        width: 100px;
+        height: 100px;
+}
+
+    .user-card-title {
+        font-size: 25px;
+        line-height: 50px;
+        letter-spacing: -2%;
+}
+    .user-card-text {
+        width: 100%;
+        font-size: 16px;;
+        line-height: 25px;
+        letter-spacing: 0;
+}   
+    .new-update {
+        width: 100%;
+}
+
+    .input-group {
+        width: 70% !important;
+    }
+
+   .input-info-button {
+        width: 25%;
+        height: 48px;
+        top: 6px;
+        left: 69%;
+        padding-top: 7px;
+        padding-right: 32px;
+        padding-left: 32px;
+}
+
+    .card-update-cont {
+        width: 400px;
+        margin-top: 70px;
+        margin-left: 3%;
+}
+
+    .card-update-title{
+        width: 30%;
+        font-size: 45px;
+}
+
+    .element-update {
+        width: 256px;
+        height: 36px;
+        margin-top: 120px;
+        margin-left: 25px;
+        z-index: -1;
+}
+
+    .update-text-p {
+        width: 70%;
+        font-size: 15px;
+        margin-top: 30px;
+}
+
+    .iphone {
+        display: none;
+        margin-top: 30px;
+        margin-left:180px;
+}
+
+    .exchange {
+        display: none;
+}
+
+    .big-phone {
+        display: none;
+}
+    .handsome-smile {
+        width: 347px;
+        height: 548px;
+        top: -83px;
+        right: 25px;
+        opacity: 1;
+    }  
+    
+    .footer-bottom {
+        margin-top: 50px;
+    }
+}
+
+@media (max-width: 992px) {
+    .xl-screen {
+        width: 70%;
+    }
+
+    .trade-header {
+        width: 90%;
+    }
+    
+    .trade-header-img {
+        top: 185.25px; 
+    }
+
+    .main-swap-container {
+        /* border: 4px solid red; */
+        height: 250px;
+    }
+
+    .swap-x-card  {
+         margin-top: auto;
+         margin-bottom: auto;
+        /* border: 3px solid blue; */
+        height: 100px;
+    }
+    
+    .card-two {
+        width: 100%; 
+        margin: 23px auto 23px auto;
+    }
+
+    .how-it-works-container  {
+        width: 90%;
+        margin-left:48px !important;;
+    }
+
+    .how-it-works {
+        width: 30%;
+        margin: 0 auto 0 auto;
+    }
+
+    .benefit-container {
+        width: 93%;
+    }
+     
+    .main-swap-row {
+        margin-top: 0;
+        width: 100% !important;
+        height: 100% !important;
+    }
+    
+    .users {
+        width: 90px;
+        height: 90px;
+
+    }
+
+     .other-user {
+        width: 100%;
+    }
+
+    .footer-bottom {
+        margin-top: 20px;
+    }
+}
+
+@media (max-width: 768px) {
+    .trade-header {
+        width: 95%;
+        font-size: 43px;
+    }
+
+    .xl-screen {
+       width: 90%;
+    }
+
+    .trade-header-img {
+        width: 80%;
+        top: 165.25px; 
+        left: 3.41px; 
+        rotate: 0.16 deg
+    }
+
+    .trade-p {
+        margin-top: 20px;
+        width: 100%;
+        line-height: 22px;
+        font-size: 16px !important;
+        color: #7B7B7B;
+    }
+
+    .trade-button {
+        width: 240px;
+        height: 55px;
+        margin-top: 5px;
+        opacity: 1;
+}
+
+    .image-container {
+        margin-top: 50px !important;
+        width: 100%;
+        object-fit: cover;
+     }
+
+    .image-container img{
+        background-position: center;
+        width: 100%;
+    }
+  
+    .main-container {
+        box-sizing: border-box;
+        overflow: hidden;
+        width: 100%;
+        height: fit-content !important;
+        opacity: 1;
+    }
+
+    .mobile-container {
+        margin-top: 0px;
+    }
+
+    .mobile-card-container {
+        width: 72% !important;
+        gap: 20px !important;
+    }
+    
+    .trade-content {
+        width: 100% !important;
+        height: fit-content !important;
+        margin-top: -80px !important;
+        opacity: 1;
+    }
+
+    .content {
+        width: 100% !important;
+        margin-top: 0px !important;
+        height: 520px;
+        display: flex;
+        flex-direction: column;
+    }
+    
+    .trade-image {
+        width: 25% !important;
+    }
+ 
+    .trade-cont {
+        width: 80% !important;
+        border: 1px solid dark;
+    }
+
+    .content-p {
+        font-family: Inter;
+        font-weight: 400;
+        font-size: 11.78px;
+        color: var(--paragraph);
+        margin-top: -3px !important;
+    }
+ 
+    .card-group {
+        margin-left: auto;
+        margin-right: auto;
+        margin-top: 30px;
+        width: 100% !important;
+        height: fit-content !important;
+        border-radius: 19.18px;
+    }
+
+    .card {
+        width: 300px;
+        height: 258px;
+    }
+
+    .card-title {
+        font-family: Inter;
+        font-weight: 800;
+        font-style: Extra Bold;
+        font-size: 21.48px;
+        line-height: 130%;
+        letter-spacing: 0px;
+        color: var(--nab-button-bg);
+
+    }
+
+    .card-text {
+        font-family: Nunito;
+        font-weight: 400;
+        font-style: Regular;
+        font-size: 12.27px;
+        line-height: 150%;
+        letter-spacing: 0%;
+    }
+
+    .how-it-works-container {
+        display: flex;
+        flex-wrap: wrap;
+        width: 95%;
+        margin-left: auto !important;
+        margin-right: auto !important;
+        /* border: 3px solid red; */
+    }
+
+    .how-it-works {
+        font-size: 36px;
+        line-height: 88px;
+        width: 90%; 
+        height: fit-content !important;
+    }
+        
+    .card-body-two {
+        width: 65%;
+        height: 200px;
+    }
+
+    .card-title-two {
+        font-size: 16px;
+        color: #62049C;
+    }
+
+    .card-title-three {
+        font-size: 15px;
+        text-align: justify;
+    }
+
+    .upload {
+        width: 120px;
+        height: 80px;
+    }
+
+    .pro-tips {
+        width: 100%;
+        margin-left: 0;
+    }
+
+    .pro-tips  h4 {
+        font-size: 14px;
+    }
+
+    .special {
+        width: 120px; 
+        height: 155px
+    }
+
+    .swap-smile {
+        width: 134px;
+        height: 148px;
+    }
+
+    .card-two {
+        width: 100%; 
+        /* gap: 20px; */
+    }
+
+    .card-text-p {
+        font-size: 14px;
+        width: 90% !important;
+        line-height: 130%;
+        text-align: start;
+    }
+
+    .card-two:nth-child(3) {
+        margin-left: auto !important;
+    }
+
+    .barter-text-p {
+        width: 80% !important;
+        margin: 0 auto 0 auto;
+    }
+
+    .how-phone-bg {
+        display: none;
+        /* z-index: -10 !important; */
+        top: 230px; 
+        right: 0px;
+    }
+    
+    .image616-box {
+        display: flex;
+        flex-wrap: wrap;
+         align-items: center;
+        justify-content: center;
+        width: 50%;
+        height: 350px;
+        margin-left: auto;
+        margin-right: auto;
+        margin-top: 30px;
+    }
+
+    .image617-box {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: center;
+        width: 60%;
+        height: 300px;
+        margin-right: auto;
+        margin-left: auto;
+        margin-top: -35px;
+    }
+
+    .image618-box {
+        display: flex;
+        flex-wrap: wrap;
+         align-items: center;
+        justify-content: center;
+        width: 60%;
+        height: 350px;
+        margin-right: auto;
+        margin-left: auto;
+        margin-top: 0px;
+        
+    }
+
+    .users {
+        width: 90px;
+        height: 90px;
+
+    }
+
+    .image616, .image617 {
+        margin-top: 0 !important;
+       
+    }
+
+    .image618 {
+        width: 291px;
+        height: 234;
+        margin-top: 0 !important;
+    }
+    
+    .image618-text {
+        width: 60%;
+        top: 1050px;
+        right: 150px;
+    }
+
+    .benefit-container {
+        width: 95%;
+        margin-left: auto;
+        margin-right: auto;
+    } 
+
+    .image616-text {
+        font-size: 30px !important;
+        padding-top: 0;
+        text-align: center;
+        margin-left: auto;
+        margin-right: auto;
+        width: 190px !important;
+    }
+
+    .image618-text, .image617-text {
+        font-size: 30px !important;
+        padding-top: 60px;
+        padding-left: 20px;
+        padding-top: 0;
+        text-align: center;
+        margin-left: auto;
+        margin-right: auto;
+    }
+    
+    .barter-bg {
+       display: none;
+    }
+
+    .trade-by-barter {
+        width: 100%;
+        height: 1270px;
+        background-image: url('./assets/trade-by-barter.png');
+        background-repeat: repeat-y;
+        object-fit:contain;
+    }
+
+    .benefit-text-header {
+        text-align: center;
+    }
+
+    .benefit-list {
+        font-size: 20px;
+        /* border: 2px solid blue; */
+        width: 100%;
+    }
+
+    .other-users-text {
+        width: 100%;
+        font-size: 30px;
+    }
+     
+    .new-update {
+        width: 100%;;
+    }
+        
+    .benefit-text-header {
+        text-align: start;
+    }
+
+    .new-update-header-text {
+        font-size: 45px;
+        font-family: Nunito;
+        font-weight: 800;
+        line-height: 55px;
+    }
+
+    .input-group {
+        width: 100% !important;
+    }
+
+}
+
+@media (max-width: 575.98px) {
+     .smart-section {
+        /* border: 4px solid green; */
+        height: auto;      
+    } 
+
+    .main-swap-container {
+        height: 520px;
+    }
+    
+    .mobile-header-cont {
+        height: 360px;
+    }
+   
+   .trade-header {
+        width: 100%;
+   }
+
+   .trade-p {
+        margin-top: 20px;
+   }
+
+   .trade-button {
+        margin-top: 8px;
+        width: 230px;
+        height: 55px;
+        opacity: 1;
+    }
+
+   .xl-screen {
+        width: 100%;
+    }
+
+    .card-update-cont {
+         margin-top: 260px;
+        margin-left: 0 !important;
+        width: 100%;
+    }
+
+    .card-body-update {
+        margin-left: 0 !important;
+        display: flex;
+        flex-direction: column;
+        justify-content: center !important;
+        align-items: center !important;
+    }
+
+    .handsome-smile {
+        width: 180px;
+        height: 270px;
+        top: -35px;
+        right: 25%;
+        opacity: 1;
+    }
+     
+    .other-users-text {
+        font-size: 23px;
+        color: black;
+        text-align: center;
+    }
+    .image618-box {
+        margin-top: 60px;
+        height: 350px;
+    }
+
+    .image618-text {
+        width: 307px;
+        height: fit-content;
+        top: 1085px;
+        right: 50px;
+        bottom: -0px;
+}
+   .card-update-title{
+        text-align: center;
+        width: 90%;
+        font-size: 34px;
+        line-height: 105%;
+        top: 250px !important;
+    }
+
+    .update-text-p {
+        text-align: center;
+        margin-top: -40px !important;
+    }
+
+   .element-update {
+        width: 256px;
+        height: 36px;
+        margin-top: 70px;
+        margin-left: 0 !important;
+    }
+
+    .new-update-img-container {
+        height: 490px;
+    }
+    
+    .input-info-button {
+        width: 40%;
+        height: 48px;
+         top: 6px;
+        left: 59%;
+        padding-top: 5px;
+        padding-right: 32px;
+    }
+    
+    .card-body-two {
+        width: 60%;
+    }
+    
+    .card-title-two {
+        font-size: 16px;
+        color: #62049C;
+        text-align: center;
+    }
+
+    .card-title-three {
+        font-size: 15px;
+        text-align: center;
+    }
+
+    .card-text-p {
+        text-align: center;
+    }
+
+    .newsletter-info {
+        width: 63%;
+    }
+
+    .newsletter-button {
+        width: 31%;
+        top: 0;
+        left: 73%;
+        font-size: 16px;
+    }
+
+    .benefit-container {
+        width: 100%;
+    }
+ 
+    .benefit-list li {
+        font-size: 12px;
+        /* border: 1px solid red; */
+        height: 65px;
+        margin-left: -30px;
+    }
+
+    .card {
+        width: 900px !important;
+        height: 258px;
+    } 
+
+} 
