@@ -1,0 +1,501 @@
+.main-container {
+    overflow: hidden !important;
+}
+.contact-us-container {
+    height: 417px;
+    overflow: hidden !important;
+}
+
+.contact-us {
+    width: 100%;
+    height: 417px;
+    object-fit: cover;
+    left: 0;
+    z-index: -1;
+    opacity: 1;
+}
+
+.phone-call-box {
+    width: 68px;
+    height: 68px;
+    background-color: white;
+    top: 340px;
+    right: 350px;
+    /* left: 855px; */
+}
+
+.phone-call {
+    top: 18px;
+    left: 18px;
+    width: 30px;
+    height: 30px;
+    object-fit: contain;
+}
+
+.about-header {
+    font-family: Nunito;
+    font-weight: 900;
+    font-style: Black;
+    font-size: 68px;
+    line-height: 88px;
+    letter-spacing: -2%;
+    color: #FFFFFF;
+}
+
+.about-p {
+    font-family: Nunito;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 22px;
+    line-height: 38px;
+    letter-spacing: -2%;
+    text-align: justify;
+    color: #D9D9D9;
+}
+
+.email-call-container {
+    width: 45%;
+}
+
+.email-icon{
+    width: 61px;
+    height: 62px;
+    opacity: 1;
+
+}.phone-call-icon {
+    width: 91px;
+    height: 63px;
+    opacity: 1;
+}
+
+.col-contact-box {
+    width: 291px;
+}
+
+.curves-top {
+    background-color: #62049C;
+    width: 33.5%;
+    height: 88px;
+    opacity: 1;
+    top: 425px;
+    right: 0;
+    border-top-left-radius: 50px;
+    z-index: -1;
+}
+
+.curves-top h2 {
+    font-family: Nunito;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 25px;
+    line-height: 38px;
+    letter-spacing: -2%;
+    text-align: justify;
+    padding: 20px;
+}
+
+.contact-box {
+    width: 291px;
+    height: 212px;
+     background: linear-gradient(#F4EAFA, #F4EAFA) padding-box,
+    linear-gradient(135deg, #4F9CF9, #62049C) border-box;
+    border: 2.8px solid transparent;
+}
+
+.contact-icon-header {
+    font-family: Inter;
+    font-weight: 800;
+    font-style: Extra Bold;
+    font-size: 21.48px;
+    line-height: 130%;
+    letter-spacing: 0px;
+    color: #62049C;
+}
+
+.contact-icon-p {
+    font-family: Nunito;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 24px;
+    line-height: 150%;
+    letter-spacing: 0%;
+    text-align: center;
+    color: #424242;
+}
+
+.contact-p {
+    font-family: Nunito;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 24px;
+    line-height: 38px;
+    letter-spacing: -2%;
+}
+
+.form {
+    width: 80%;
+}
+
+.first-name-data {
+    height: 74px;
+    font-family: Nunito;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 20px;
+    line-height: 38px;
+    letter-spacing: -2%;
+    text-align: justify;
+    background-color: #F4EAFA;
+    border: 1px solid #62049C80;
+
+}
+
+.email-data {
+    height: 74px;
+    font-family: Nunito;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 20px;
+    line-height: 38px;
+    letter-spacing: -2%;
+    text-align: justify;
+    background-color: #F4EAFA;
+    border: 1px solid #62049C80;
+}
+
+.form-massage {
+    width: 100%;
+    height: 254px;
+    border: 1px solid #62049C80;
+    font-family: Nunito;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 20px;
+    line-height: 38px;
+    letter-spacing: -2%;
+    background-color: #F4EAFA;
+}
+
+.firstName-container {
+    width: 40%;
+}
+
+.email-container {
+    width: 40%;
+}
+
+input {
+    outline: none;
+}
+
+.form-button-send {
+    padding: 11px 40px 10px 40px;
+    font-family: Nunito;
+    font-weight: 800;
+    font-style: ExtraBold;
+    font-size: 16.86px;
+    line-height: 26.7px;
+    letter-spacing: -2%;
+    text-align: justify;
+    color: #FFFFFF;
+    background-color: #62049C;
+    margin-left: 89.5%;
+}
+
+@media (max-width: 1366px) {
+    .curves-top {
+        width: 33%;
+        height: 89px;
+        opacity: 1;
+        top: 425px;
+        right: 0;
+    }
+
+    .phone-call-box {
+        width: 68px;
+        height: 68px;
+        background-color: white;
+        top: 340px;
+        right: 260px;
+        /* left: 855px; */
+}
+
+}
+
+@media (max-width: 1297px) {
+    .form-button-send {
+       margin-left: 87%;
+}
+    .curves-top {
+        display: flex;
+        width: 32.2%;
+        min-width: 10%;
+        height: 90px;
+        opacity: 1;
+        top: 423px;
+        right: 0;
+}   
+    .curves-top h2 {
+        display: block;
+        font-size: 20px;
+        text-align: justify;
+        padding-left:80px;
+
+}   
+
+   .email-call-container {
+   
+     width: 49%;
+   }
+
+    .phone-call-box {
+        width: 47px;
+        height: 47px;
+        top: 350px;
+        right: 275px;
+        /* left: 855px; */
+}
+
+    .phone-call {
+        top: 13px;
+        left: 13px;
+        width: 20px;
+        height: 20px;
+        object-fit: contain;
+}
+    
+}
+
+@media (max-width: 992px) {
+       .contact-us-container {
+        margin-top: 72px;
+    }
+ 
+    .navbar-containers {
+        display: none !important;
+    }
+
+    .navbar {
+        display: block !important;
+
+    }
+
+    .about-header {
+        font-weight: 800;
+        font-size: 45px;
+        line-height: 88px;
+}
+    .about-p {
+        font-size: 18px;
+        line-height: 38px;
+      
+}
+
+    .curves-top {
+        display: flex !important;
+        width: 26.6%;
+        min-width: 18%;
+        height: 90px;
+        opacity: 1;
+        top: 400px;
+        right: 0;
+}   
+    .curves-top h2 {
+        margin-top: 30px;
+        font-size: 16px;
+        padding-left: 45px;
+
+}   
+     .email-call-container {
+           max-width: 70%;
+     }
+  
+    .phone-call-box {
+        width: 47px;
+        height: 47px;
+        top: 335px;
+        right: -20px;
+        /* left: 855px; */
+}
+    .mission-arrow {
+        top: 800px;
+        right: -0px;
+        height: 604px;
+}
+
+    .our-mission-header {
+        font-size: 58px;
+}
+
+    .our-mission-header > span {
+        color: #62049C;
+}
+
+    .our-mission-p {
+        font-weight: 600;
+        font-size: 18px;
+        
+} 
+  .email-call-container {
+        width: 65%;
+}
+
+    .form-button-send {
+        margin-left: 85%;
+}
+
+     
+}
+
+@media (max-width: 778px) {
+  
+     .about-header {
+        font-weight: 800;
+        font-size: 40px;
+        line-height: 88px;
+}
+    .about-p {
+      
+        font-size: 19px;
+        line-height: 38px;
+      
+}
+    .mission-arrow {
+        top: 800px;
+        right: -0px;
+        height: 604px;
+}
+
+    .our-mission-header {
+        font-size: 50px;
+}
+
+    .our-mission-header > span {
+        color: #62049C;
+}
+
+    .our-mission-p {
+        font-weight: 600;
+        font-size: 19px;
+       
+}   
+    .email-call-container {
+        width: 80%;
+}   
+    .form-button-send {
+        margin-left: 81%;
+}
+    .curves-top {
+        display: flex;
+        width: 21.4%;
+         top: 391px;
+         right: 0;
+          height: 99px;
+            background-color: #740cb4dc;
+    }
+
+    .curves-top > h2 {
+        display: none;
+    }
+
+    .phone-call-box {
+        display: none !important;
+    }
+
+    .contact-us {
+        object-fit: cover;
+    }
+
+    
+    .info-input-contactUs {
+        display: flex !important;
+        flex-direction: column;
+        gap: 20px;
+    }
+  
+    .firstName-container, .email-container {
+        width: 100%;
+}   
+
+}
+
+@media (max-width: 500px) {
+         .about-header {
+        font-size: 40px;
+        line-height: 67px;
+}
+
+.info-input-contactUs {
+    display: flex !important;
+    flex-direction: column;
+}
+
+.firstName-container, .email-container {
+    width: 100%;
+}
+    .about-p {
+      
+        font-size: 16px;
+        line-height: 30px;
+}
+
+       .curves-top {
+          display: flex;
+        width: 21.4%;
+         top: 391px;
+         right: 0;
+          height: 99px;
+            background-color: #740cb4dc;
+    }
+    .mission-arrow {
+        top: 800px;
+        right: -0px;
+        height: 604px;
+}
+    .our-mission-header {
+        font-size: 50px;
+}
+    .our-mission-header > span {
+        color: #62049C;
+}
+
+    .our-mission-p {
+        font-weight: 600;
+        font-size: 16px;
+         line-height: 28px;
+       
+   }
+
+   .col-contact-box {
+        /* width: 50%; */
+        padding-left: 0 !important;
+        margin-left: auto;
+        margin-right: auto;
+        /* padding-right: auto !important; */
+   }
+    
+   .email-call-container {
+        width: fit-content;
+        height: 510px;
+}   
+    .form-button-send {
+       margin-left: 62%;
+  
+} 
+
+   .contact-box {
+        width: 100% !important;
+     }  
+    .first-name-data, .email-data {
+      height: 54px;
+      font-size: 17px;
+      padding-left: 10px !important;
+}
+    .telephone {
+        display: none !important;
+    }
+    .form-massage {
+         height: 170px;
+    }
+
+}

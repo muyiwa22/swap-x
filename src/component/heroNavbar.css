@@ -1,0 +1,115 @@
+.nav-box {
+  background-color: #62049C33;
+}
+
+.navbar-containers {
+  width: 95%;
+}
+
+.nav-logo {
+  font-weight: 600;
+}
+
+.logo {
+  width: 150px;
+  height: auto;
+}
+
+.nav-list {
+  width: 42%;
+}
+
+.nav-text-list {
+  width: 71%;
+}
+
+.nav-text,  .mobile-nav-button {
+  opacity: 1;
+   color: #424242;
+   font-family: Nunito;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 16px;
+    line-height: 36px;
+    letter-spacing: 0px;
+    text-align: center;
+    /* border: 1px solid red; */
+
+}
+
+.nav-text:hover, .nav-button:hover {
+  background-color: #62049C;
+  color: #ffff;
+  border-radius: 5px;
+}
+
+.nav-button {
+  border: none !important;
+  padding: 8px 20px;
+  font-weight: 500;
+}
+
+.nav-button:hover {
+  background-color: #4a0373 !important;
+  border-color: #4a0373 !important;
+}
+
+/* Navigation link hover effects */
+.nav-link:hover {
+  color: #62049C !important;
+  text-decoration: none;
+}
+
+/* Mobile navbar customizations */
+.navbar-toggler {
+  border-color: #62049C;
+}
+
+.navbar-toggler:focus {
+  box-shadow: 0 0 0 0.25rem rgba(98, 4, 156, 0.25);
+}
+
+.navbar-toggler-icon {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%2898, 4, 156, 0.75%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+
+    .mobile-nav {
+    position: absolute;
+    left: 0;
+    width: 100%;
+    z-index: 9999;
+    background-color: #62049C33;
+  }
+
+/* Responsive adjustments */
+@media (max-width: 991.98px) {
+  .navbar-collapse {
+    border-radius: 8px;
+    padding: 15px;
+    margin: 50px 0 10px 0;
+  }
+
+
+
+  #mobile-navbar-nav {
+    margin-top: 10px;  
+  }
+
+  .nav-text:hover {
+    width: 100%;
+    background-color: #62049C;
+    color: #ffff;
+    border-radius: 5px;
+}
+
+.mobile-nav-button {
+  color: #ffff;
+}
+
+ .mobile-nav-button:hover {
+    background-color: #62049C;
+    color: #ffff;
+    border-radius: 5px;
+ }
+
+}
